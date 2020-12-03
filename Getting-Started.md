@@ -41,32 +41,40 @@ If you have Arduino IDE open, restart it. Under `Sketch -> Include Library` you 
 
 To use the examples, go to `File -> Examples -> ptScheduler` and open a sketch you prefer. The basic operation is demonstrated in the **[Basic.ino](https://github.com/vishnumaiea/ptScheduler/tree/main/examples/Basic)** sketch.
 
-## Usage
+## Basic Usage
 
-To create a new task, you have the following constructors available.
-
-```cpp
-ptScheduler (interval);  //default EPO mode (unless you set the iterations)
-ptScheduler (mode, interval); //EPO, EIO, UPO, UIO
-ptScheduler (mode, interval_1, interval_2);
-ptScheduler (mode, interval_list, interval_count);
-```
-
-The intervals are specified in milliseconds. If you want to run a task once every second, you should use the **[Equal interval, Periodic, Oneshot]** or the **EPO** mode.
+Let's look at a basic Hello World example.
 
 ```cpp
+#include "ptScheduler.h"
+
+//create tasks
 ptScheduler sayHello = ptScheduler(1000);
-```
 
-`sayHello` is a new object that you can use to invoke the `call()` function anywhere in the code. To do that, enclose the `call()` in any conditional statements. For example,
+//setup function runs once
+void setup() {
+  Serial.begin(9600);
+}
 
-```cpp
+//infinite loop
 void loop() {
-  if (sayHello.call()) {
+  if (sayHello.call()) {  //executed every second
     Serial.println("Hello World");
   }
+
+  //add other tasks and non-blocking code here
 }
 ```
+In the first line we add the header file. Then we create a new object, instantiating it with a value **1000 milliseconds**. This creates a new task that will be executed **once every second** for an indefinite period of time, unless you stop it manually.
 
-This will print `Hello World` to the serial monitor every second.
+In the loop function, we invoke the `call()` function. If the time elapses 1 second after the last execution, **call()** return **true**. This means the code inside the conditional block will be executed once. If the time elapsed is less than 1 second, call() will return false, and the conditional code is skipped.
 
+If you open the serial monitor, you will see `Hello World` printed every second.
+
+## Modes
+
+Depending on how a task is executed, there are 8 modes. Each mode differ based on three things.
+
+### Equal or Unequal intervals
+
+Tasks are periodic and their intervals can be different.
