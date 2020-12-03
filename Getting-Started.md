@@ -47,7 +47,7 @@ To use the examples, go to `File -> Examples -> ptScheduler` and open a sketch y
 
 ## Basic Usage
 
-Let's look at a basic Hello World example.
+Let's look at a basic `Hello World` example.
 
 ```cpp
 #include "ptScheduler.h"
