@@ -1,4 +1,4 @@
-![ptScheduler](https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Logomark-01-PNG-1_2.png)
+![ptScheduler](https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Logomark-01-PNG-1_4.png)
 
 ##  Description
 
