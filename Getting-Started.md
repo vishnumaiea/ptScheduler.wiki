@@ -71,7 +71,7 @@ void loop() {
 ```
 In the first line we add the header file. Then we create a new object, instantiating it with a value **1000 milliseconds**. This creates a new task that will be executed **once every second** for an indefinite period of time, unless you stop it manually.
 
-In the loop function, we invoke the `call()` function. If the time elapses 1 second after the last execution, **call()** return **true**. This means the code inside the conditional block will be executed once. If the time elapsed is less than 1 second, call() will return false, and the conditional code is skipped.
+In the loop function, we invoke the `call()` function. If the time elapses 1 second after the last execution, `call()` returns **true**. This means the code inside the conditional block will be executed once. If the time elapsed is less than 1 second at any point, `call()` will return **false**, and the conditional code is skipped.
 
 If you open the serial monitor, you will see `Hello World` printed every second.
 
