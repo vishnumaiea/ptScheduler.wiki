@@ -8,7 +8,7 @@ Under the hood, ptScheduler uses the native `millis()` implementation. The `mill
 
 When you create a new ptScheduler object, you can specify the time intervals and execution modes. All the class member variables and functions are public and therefore gives you full control over your tasks, allowing dynamically changing the behavior of the task.
 
-To run a task, just enclose the **`call()`** function inside a **conditional** statement, either inside your infinite loop or inside a function. Every time you invoke the `call()` function, it checks the elapsed time to determine if your task has to be executed. If yes, it will return `true` and cause the code under the conditional block to be executed once.
+To run a task, just enclose the **`call()`** function inside any **conditional** statement, either inside your infinite loop or inside a function. Every time you invoke the `call()` function, it checks the elapsed time to determine if your task has to be executed. If yes, it will return `true` and cause the code under the conditional block to be executed once.
 
 ###  Advantages
 1. Write non-blocking periodic tasks with any number of custom length intervals and iterations.
@@ -27,13 +27,17 @@ To run a task, just enclose the **`call()`** function inside a **conditional** s
 
 8. ptScheduler can be stripped down to remove all unwanted modes and thus reduce code size.
 
+9. ptScheduler tasks can coexist with preemptive RTOS tasks (such as FreeRTOS tasks).
+
 ###  Limitations
 
 1. ptScheduler is not a replacement for a proper RTOS and doesn't have advanced features.
 
 2. There is no guarantee your task will be executed at exact intervals. If another task takes a long time to complete, it can delay all other tasks.
 
-3. Does not work when interrupts are disabled globally, because doing so will also prevent the `millis()` function from running.
+3. You have to poll the call() function continuously to determine when to run your task.
+
+4. Does not work when interrupts are disabled globally, because doing so will also prevent the `millis()` function from running.
 
 ##  Installation
 
@@ -41,9 +45,9 @@ To install ptScheduler to your computer,
 * Method 1 : Using git, clone this repository to your default Arduino `libraries` folder in your root workspace folder.
 * Method 2 : Download the repository as a ZIP file and extract it to the `libraries` folder.
 
-If you have Arduino IDE open, restart it. Under `Sketch -> Include Library` you will see the ptScheduler library in the _Contributed librarie_s category. That means the library is properly installed.
+If you have Arduino IDE open, restart it. Under `Sketch -> Include Library` you will see the ptScheduler library in the _Contributed libraries_ category. That means the library is installed correctly.
 
-To use the examples, go to `File -> Examples -> ptScheduler` and open a sketch you prefer. The basic operation is demonstrated in the **[Basic.ino](https://github.com/vishnumaiea/ptScheduler/tree/main/examples/Basic)** sketch.
+To use the examples, go to `File -> Examples -> ptScheduler` and open an example sketch you like. The basic operation is demonstrated in the [Hello-World.ino](https://github.com/vishnumaiea/ptScheduler/blob/main/examples/Hello-World/Hello-World.ino) and **[Basic.ino](https://github.com/vishnumaiea/ptScheduler/tree/main/examples/Basic)** sketches.
 
 ## Basic Usage
 
@@ -69,9 +73,9 @@ void loop() {
   //add other tasks and non-blocking code here
 }
 ```
-In the first line we add the header file. Then we create a new object, instantiating it with a value **1000 milliseconds**. This creates a new task that will be executed **once every second** for an indefinite period of time, unless you stop it manually.
+In the first line we add the header file. Then we create a new object, instantiating it with a value of **1000 milliseconds**. This creates a new task that will be executed **once every second** for an indefinite period of time, unless you stop it manually.
 
-In the loop function, we invoke the `call()` function. If the time elapses 1 second after the last execution, `call()` returns **true**. This means the code inside the conditional block will be executed once. If the time elapsed is less than 1 second at any point, `call()` will return **false**, and the conditional code is skipped.
+Every time the loop() function is executed, the `call()` function is invoked. The function checks the elapsed time, and if it elapses 1 second after the last execution, `call()` returns **true**. This means the code inside the conditional block will be executed once. If the time elapsed is less than 1 second at any point, `call()` will return **false**, and the conditional code is skipped.
 
 If you open the serial monitor, you will see `Hello World` printed every second.
 
