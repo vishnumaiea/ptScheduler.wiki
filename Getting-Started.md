@@ -83,6 +83,6 @@ If you open the serial monitor, you will see `Hello World` printed every second.
 
 Depending on how a task is executed, there are 8 modes. Each mode differ based on three things.
 
-### Equal or Unequal intervals
+### 1. Equal or Unequal intervals
 
 Tasks are periodic and their intervals can be different.
