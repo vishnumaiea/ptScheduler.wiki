@@ -35,7 +35,7 @@ To run a task, just enclose the **`call()`** function inside any **conditional s
 
 2. There is no guarantee your task will be executed at exact intervals. If another task takes a long time to complete, it can delay all other tasks.
 
-3. You have to poll the call() function continuously to determine when to run your task.
+3. You have to poll the `call()` function continuously to determine when to run your task.
 
 4. Does not work when interrupts are disabled globally, because doing so will also prevent the `millis()` function from running.
 
