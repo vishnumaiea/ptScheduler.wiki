@@ -1,5 +1,3 @@
-# Reference
-
 ## Macro Constants
 
 Here we have all the modes and constants defined.
