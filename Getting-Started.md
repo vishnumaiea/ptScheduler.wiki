@@ -81,7 +81,11 @@ If you open the serial monitor, you will see `Hello World` printed every second.
 
 ## Modes
 
-There are two types of tasks - **oneshot** and **spanning**. A oneshot task is executed **once** every recurring intervals. See the graph below.
+There are three properties that determine the task mode.
+
+### 1. Oneshot or Spanning
+
+There are two types of tasks - **oneshot** and **spanning**. A oneshot task is executed **once** every recurring interval. See the graph below.
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Oneshot_1.png" alt="ptScheduler Oneshot Task" width="700"/>
 
@@ -91,10 +95,72 @@ A **spanning task** is a one that is executed repeatedly during an interval. See
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Equal-Initerval_1.png" alt="ptScheduler Spanning Task" width="700"/>
 
-Depending on how a task is executed, there are 8 modes. Each mode differ based on three things.
+Both the tasks shown above have a single interval value of T<sub>i</sub>
 
-### 1. Equal or Unequal intervals
+### 2. Equal or Unequal Intervals
 
-Tasks are periodic and their intervals can be equal or unequal. For example below is a spanning task 
+Tasks are **periodic** or **recurring** and their intervals can be equal or unequal. For example below is a spanning task with two unequal intervals.
 
-pTschdeuler allows to set any number of intervals of any length.
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Unequal-Interval_1.png" alt="ptScheduler Unequal Interval Spanning Task" width="700"/>
+
+pTschdeuler allows to set any number of intervals of any length. For example something like below is also possible with 6 interval values of different lengths. Every interval set is called an **iteration**. This iteration or pattern can repeat as many time you want.
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Unequal-Interval_2.png" alt="ptScheduler Unequal Interval Spanning Task" width="700"/>
+
+### 3. Periodic/Recurring or Iterated
+
+A task can run for either an indefinite period of time or stop after after a number of iterations. You can set the number of iteration for a task using `setIteration()` function. If no iteration was set (`itearations` = 0), it will be a periodic indefinite task.
+
+Depending on these properties, there can be 8 modes.
+
+#### 1. EPO - Equal, Periodic, Onehsot
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-EPO_1.png" alt="ptScheduler EPO Task" width="700"/>
+
+Set mode to `PT_MODE_EPO` to use this.
+
+#### 2. EIO - Equal, Iterated, Onehsot
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-EIO_1.png" alt="ptScheduler EIO Task" width="700"/>
+
+Set mode to `PT_MODE_EIO` to use this.
+
+#### 3. UPO - Unequal, Periodic, Onehsot
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UPO_1.png" alt="ptScheduler UPO Task" width="700"/>
+
+Set mode to `PT_MODE_UPO` to use this.
+
+#### 4. UIO - Unequal, Iterated, Onehsot
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UIO_1.png" alt="ptScheduler UIO Task" width="700"/>
+
+Set mode to `PT_MODE_UIO` to use this.
+
+#### 5. EPS - Equal, Periodic, Spanning
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-EPS_1.png" alt="ptScheduler EPS Task" width="700"/>
+
+Set mode to `PT_MODE_EPS` to use this.
+
+#### 6. EIS - Equal, Iterated, Spanning
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-EIS_1.png" alt="ptScheduler EIS Task" width="700"/>
+
+Set mode to `PT_MODE_EIS` to use this.
+
+#### 7. UPS - Unequal, Periodic, Spanning
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UPS_1.png" alt="ptScheduler UPS Task" width="700"/>
+
+Set mode to `PT_MODE_UPS` to use this.
+
+#### 8. UIS - Unequal, Iterated, Spanning
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UIS_1.png" alt="ptScheduler UIS Task" width="700"/>
+
+Set mode to `PT_MODE_UIS` to use this.
+
+In addition to these, you can set a skip time or a pre-task delay. You can either express this delay in milliseconds, number of intervals or number of iterations.
+
+See the next page for detailed explanation of all functions and variables.
