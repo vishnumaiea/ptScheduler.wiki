@@ -117,49 +117,61 @@ Depending on these properties, there can be 8 modes.
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-EPO_1.png" alt="ptScheduler EPO Task" width="700"/>
 
-Set mode to `PT_MODE_EPO` to use this.
+This example has a single interval value of T<sub>i</sub>.
+
+Call `setTaskMode(PT_MODE_EPO)` to use this mode.
 
 #### 2. EIO - Equal, Iterated, Oneshot
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-EIO_1.png" alt="ptScheduler EIO Task" width="700"/>
 
-Set mode to `PT_MODE_EIO` to use this.
+This example also has single interval value but it is iterated. After 5 iterations, the task will be either disabled or suspended.
+
+Call `setTaskMode(PT_MODE_EIO)` to use this mode.
 
 #### 3. UPO - Unequal, Periodic, Oneshot
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UPO_1.png" alt="ptScheduler UPO Task" width="700"/>
 
-Set mode to `PT_MODE_UPO` to use this.
+This example has two intervals T<sub>1</sub> and T<sub>2</sub>.
+
+Call `setTaskMode(PT_MODE_UPO)` to use this mode.
 
 #### 4. UIO - Unequal, Iterated, Oneshot
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UIO_1.png" alt="ptScheduler UIO Task" width="700"/>
 
-Set mode to `PT_MODE_UIO` to use this.
+This example has two intervals and the iteration is set to 2.
+
+Call `setTaskMode(PT_MODE_UIO)` to use this mode.
 
 #### 5. EPS - Equal, Periodic, Spanning
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-EPS_1.png" alt="ptScheduler EPS Task" width="700"/>
 
-Set mode to `PT_MODE_EPS` to use this.
+This is a spanning task with equal interval. Iteration is not set and so it repeats indefinitely.
+
+Call `setTaskMode(PT_MODE_EPS)` to use this mode.
 
 #### 6. EIS - Equal, Iterated, Spanning
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-EIS_1.png" alt="ptScheduler EIS Task" width="700"/>
 
-Set mode to `PT_MODE_EIS` to use this.
+This has iterations set to 4.
+
+Call `setTaskMode(PT_MODE_EIS)` to use this mode.
 
 #### 7. UPS - Unequal, Periodic, Spanning
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UPS_1.png" alt="ptScheduler UPS Task" width="700"/>
 
-Set mode to `PT_MODE_UPS` to use this.
+Call `setTaskMode(PT_MODE_UPS)` to use this mode.
 
 #### 8. UIS - Unequal, Iterated, Spanning
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UIS_1.png" alt="ptScheduler UIS Task" width="700"/>
 
-Set mode to `PT_MODE_UIS` to use this.
+Call `setTaskMode(PT_MODE_UIS)` to use this mode.
 
 In addition to these, you can set a skip time or a pre-task delay. You can either express this delay in milliseconds, number of intervals or number of iterations.
 
