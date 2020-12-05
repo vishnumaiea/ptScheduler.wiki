@@ -34,7 +34,7 @@ There is only one custom type defined. `time_ms_t` is for storing millisecond va
 class ptScheduler;
 ```
 
-There's only class that wraps all the functions, state variables and counters for every task.
+There is only one class that wraps all the functions, state variables and counters for every task.
 
 ## Member Functions
 
