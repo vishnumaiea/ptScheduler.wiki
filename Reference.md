@@ -356,7 +356,7 @@ Prints all the status variables, flags and counters to the serial port. Useful f
 
 ## Member Variables
 
-I think these self-explanatory.
+I think these are self-explanatory.
 
 ```cpp
 time_ms_t entryTime = 0;  //the entry point of a task, returned by millis()
