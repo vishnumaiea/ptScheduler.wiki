@@ -47,7 +47,7 @@ To install ptScheduler to your computer,
 
 If you have Arduino IDE open, restart it. Under `Sketch -> Include Library` you will see the ptScheduler library in the _Contributed libraries_ category. That means the library is installed correctly.
 
-To use the examples, go to `File -> Examples -> ptScheduler` and open an example sketch you like. The basic operation is demonstrated in the [Hello-World.ino](https://github.com/vishnumaiea/ptScheduler/blob/main/examples/Hello-World/Hello-World.ino) and **[Basic.ino](https://github.com/vishnumaiea/ptScheduler/tree/main/examples/Basic)** sketches.
+To use the examples, go to `File -> Examples -> ptScheduler` and open an example sketch you like. The basic operation is demonstrated in the **[Hello-World.ino](https://github.com/vishnumaiea/ptScheduler/blob/main/examples/Hello-World/Hello-World.ino)** and **[Basic.ino](https://github.com/vishnumaiea/ptScheduler/tree/main/examples/Basic)** sketches.
 
 ## Basic Usage
 
