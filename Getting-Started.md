@@ -103,7 +103,7 @@ Tasks are **periodic** or **recurring** and their intervals can be equal or uneq
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Unequal-Interval_1.png" alt="ptScheduler Unequal Interval Spanning Task" width="700"/>
 
-pTschdeuler allows to set any number of intervals of any length. For example something like below is also possible with 6 interval values of different lengths. Every interval set is called an **iteration**. This iteration or pattern can repeat as many time you want.
+pTschdeuler allows you to set any number of intervals of any length. For example something like below is also possible with 6 interval values of different lengths. Every interval set is called an **iteration**. This iteration or pattern can repeat as many time you want.
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Unequal-Interval_2.png" alt="ptScheduler Unequal Interval Spanning Task" width="700"/>
 
