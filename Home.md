@@ -8,7 +8,7 @@ Under the hood, ptScheduler uses the native `millis()` implementation. The `mill
 
 When you create a new ptScheduler object, you can specify the time intervals and execution modes. All the class member variables and functions are public and therefore gives you full control over your tasks, allowing dynamically changing the behavior of the task.
 
-To run a task, just enclose the **`call()`** function inside any **conditional** statement, either inside your infinite loop or inside a function. Every time you invoke the `call()` function, it checks the elapsed time to determine if your task has to be executed. If yes, it will return `true` and cause the code under the conditional block to be executed once.
+To run a task, just enclose the **`call()`** function inside any **conditional statements**, either inside your infinite loop or inside a function. Every time you invoke the `call()` function, it checks the elapsed time to determine if your task has to be executed. If yes, it will return `true` and cause the code under the conditional block to be executed once.
 
 ###  Advantages
 1. Write non-blocking periodic tasks with any number of custom length intervals and iterations.
