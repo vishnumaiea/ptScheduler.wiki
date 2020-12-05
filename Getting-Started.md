@@ -149,7 +149,7 @@ Call `setTaskMode(PT_MODE_UIO)` to use this mode.
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-EPS_1.png" alt="ptScheduler EPS Task" width="700"/>
 
-This is a spanning task with equal interval. Iteration is not set and so it repeats indefinitely.
+This is a spanning task with equal intervals. Iteration is not set and so it repeats indefinitely.
 
 Call `setTaskMode(PT_MODE_EPS)` to use this mode.
 
@@ -165,11 +165,15 @@ Call `setTaskMode(PT_MODE_EIS)` to use this mode.
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UPS_1.png" alt="ptScheduler UPS Task" width="700"/>
 
+This spanning task has two unequal intervals T<sub>1</sub> and T<sub>2</sub>.
+
 Call `setTaskMode(PT_MODE_UPS)` to use this mode.
 
 #### 8. UIS - Unequal, Iterated, Spanning
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UIS_1.png" alt="ptScheduler UIS Task" width="700"/>
+
+This spanning task has two unequal intervals T<sub>1</sub> and T<sub>2</sub> and is also iterated.
 
 Call `setTaskMode(PT_MODE_UIS)` to use this mode.
 
