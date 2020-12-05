@@ -71,7 +71,7 @@ ptScheduler (time_ms_t interval_1);
 This is the simplest method to create a ptScheduler object.
 
 **Parameters** : 
-1. Time in _milliseconds_. Negative values will be automatically converted to positive values using `abs()` method. The task mode will be set to `PT_MODE_EPO` and other values to their defaults. An array will be dynamically allocated to hold the interval value and the pointer `intervalList` is updated with the address of this location. `intervalLength` will be set to 1.
+1. `interval_1` : Time in _milliseconds_. Negative values will be automatically converted to positive values using `abs()` method. The task mode will be set to `PT_MODE_EPO` and other values to their defaults. An array will be dynamically allocated to hold the interval value and the pointer `intervalList` is updated with the address of this location. `intervalLength` will be set to 1.
 
 **Return** : Nothing
 
@@ -82,3 +82,21 @@ ptScheduler (uint8_t _mode, time_ms_t interval_1);
 This is the same as the previous one but we can explicitly specify the task mode here. For a single interval, only `PT_MODE_EPO`, `PT_MODE_EIO`, `PT_MODE_EPS` and `PT_MODE_EIS` modes are supported.
 
 **Parameters** :
+1. `_mode` : Any of the 8 supported modes.
+2. `interval_1` : Time in _milliseconds_.
+
+**Return** : Nothing
+
+```cpp
+ptScheduler (uint8_t _mode, time_ms_t interval_1, time_ms_t interval_2);
+```
+
+Create a task with two intervals. The interval values can be same or different. Same as before, a list will be allocated and `intervalList` will be pointed to that location. `intervalCount` will be 2 in this case.
+
+**Parameters** :
+1. `_mode` : Any of the 8 supported modes.
+2. `interval_1` : Time in _milliseconds_.
+3. `interval_2` : Time in _milliseconds_.
+
+**Return** : Nothing
+
