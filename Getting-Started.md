@@ -99,39 +99,39 @@ Both the tasks shown above have a single interval value of T<sub>i</sub>
 
 ### 2. Equal or Unequal Intervals
 
-Tasks are **periodic** or **recurring** and their intervals can be equal or unequal. For example below is a spanning task with two unequal intervals.
+Tasks are **periodic** or **recurring** and their intervals can be equal or unequal. For example, below is a spanning task with two unequal intervals.
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Unequal-Interval_1.png" alt="ptScheduler Unequal Interval Spanning Task" width="700"/>
 
-pTschdeuler allows you to set any number of intervals of any length. For example something like below is also possible with 6 interval values of different lengths. Every interval set is called an **iteration**. This iteration or pattern can repeat as many time you want.
+pTschdeuler allows you to set any number of intervals of any length. For example, something like below is also possible with 6 interval values of different lengths. Every interval set is called an **iteration**. This iteration or pattern can repeat as many times you want.
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Unequal-Interval_2.png" alt="ptScheduler Unequal Interval Spanning Task" width="700"/>
 
 ### 3. Periodic/Recurring or Iterated
 
-A task can run for either an indefinite period of time or stop after after a number of iterations. You can set the number of iteration for a task using `setIteration()` function. If no iteration was set (`itearations` = 0), it will be a periodic indefinite task.
+A task can run for either an indefinite period of time or stop after a number of iterations. You can set the number of iteration for a task using `setIteration()` function. If no iteration was set (`itearations` = 0), it will be a periodic indefinite task.
 
 Depending on these properties, there can be 8 modes.
 
-#### 1. EPO - Equal, Periodic, Onehsot
+#### 1. EPO - Equal, Periodic, Oneshot
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-EPO_1.png" alt="ptScheduler EPO Task" width="700"/>
 
 Set mode to `PT_MODE_EPO` to use this.
 
-#### 2. EIO - Equal, Iterated, Onehsot
+#### 2. EIO - Equal, Iterated, Oneshot
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-EIO_1.png" alt="ptScheduler EIO Task" width="700"/>
 
 Set mode to `PT_MODE_EIO` to use this.
 
-#### 3. UPO - Unequal, Periodic, Onehsot
+#### 3. UPO - Unequal, Periodic, Oneshot
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UPO_1.png" alt="ptScheduler UPO Task" width="700"/>
 
 Set mode to `PT_MODE_UPO` to use this.
 
-#### 4. UIO - Unequal, Iterated, Onehsot
+#### 4. UIO - Unequal, Iterated, Oneshot
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-UIO_1.png" alt="ptScheduler UIO Task" width="700"/>
 
