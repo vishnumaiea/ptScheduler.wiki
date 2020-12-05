@@ -139,7 +139,7 @@ The destructor does nothing.
 void reset();
 ```
 
-This function resets all status variables and counters to their default values. But no user defined values will be reset, such as the intervals, iterations, skip time etc. After resetting, it will also enable the task allowing you start fresh.
+This function resets all status variables and counters to their default values. But no user defined values will be reset, such as the intervals, iterations, skip time etc. After resetting, it will also enable the task allowing you to start fresh.
 
 **Parameters** : None
 
@@ -219,7 +219,7 @@ Use this function if you need to change the interval after creating the object, 
 1. `value` : Time in milliseconds
 
 **Return** :
-1. `true` : Setting interval was successful
+1. `true` : Setting interval was successful.
 2. `false` : Setting interval was unsuccessful. It can only fail if the `intervalCount` was 0.
 
 
@@ -234,7 +234,7 @@ This updates the first two interval values in the interval list. If the interval
 2. `value_2` : Time in milliseconds
 
 **Return** :
-1. `true` : Setting interval was successful
+1. `true` : Setting interval was successful.
 2. `false` : Setting interval was unsuccessful. It can only fail if the `intervalCount` was less than 2.
 
 ### [`setIteration()`]()
@@ -249,8 +249,8 @@ This creates an iterated task. After the specified number of iterations has exec
 1. `value` : Number of iterations (positive integer)
 
 **Return** :
-1. `true` : Setting iterations was successful
-2. `false` : Setting iterations was unsuccessful. This can only fail if the task mode is invalid.
+1. `true` : Setting iterations was successful.
+2. `false` : Setting iteration was unsuccessful. This can only fail if the task mode is invalid.
 
 ### [`setSkipInterval()`]()
 
@@ -258,14 +258,14 @@ This creates an iterated task. After the specified number of iterations has exec
 bool setSkipInterval (uint32_t value);
 ```
 
-This calculates the skip time from the interval values. For example, if the interval is 1000 ms, setting `setSkipInterval(5)` will produce a skip time of **5 * 1000 = 5000 ms**. If you have multiple intervals, each of the interval will be added up to `value` times. The final value is assigned to `skipTime` and the flags `skipIntervalSet` and `skipTimeSet` are set to `true`; 
+This calculates the skip time from the interval values. For example, if the interval is 1000 ms, setting `setSkipInterval(5)` will produce a skip time of **5 * 1000 = 5000 ms**. If you have multiple intervals, each of the intervals will be added up to `value` times. The final value is assigned to `skipTime` and the flags `skipIntervalSet` and `skipTimeSet` are set to `true`.
 
 **Parameters** :
 1. `value` : Number of intervals to skip (positive integer)
 
 **Return** :
-1. `true` : Setting skip intervals was successful
-2. `false` : Setting skip intervals was unsuccessful. This can only fail if `intervalCount` was 0.
+1. `true` : Setting skip interval was successful.
+2. `false` : Setting skip interval was unsuccessful. This can only fail if `intervalCount` was 0.
 
 ### [`setSkipIteration()`]()
 
@@ -273,14 +273,14 @@ This calculates the skip time from the interval values. For example, if the inte
 bool setSkipIteration (uint32_t value);
 ```
 
-This calculates the skip time from the iteration values. Each iteration is a set of one or more interval values. The skip time is calculated as `value * (sum of intervals in the interval list)`. The final value is assigned to `skipTime` and the flags `skipIterationSet` and `skipTimeSet` are set to `true`; 
+This calculates the skip time from the iteration values. Each iteration is a set of one or more interval values. The skip time is calculated as `value * (sum of intervals in the interval list)`. The final value is assigned to `skipTime` and the flags `skipIterationSet` and `skipTimeSet` are set to `true`. 
 
 **Parameters** :
 1. `value` : Number of iterations to skip (positive integer)
 
 **Return** :
-1. `true` : Setting skip iterations was successful
-2. `false` : Setting skip iterations was unsuccessful. This can only fail if `intervalCount` was 0.
+1. `true` : Setting skip iteration was successful.
+2. `false` : Setting skip iteration was unsuccessful. This can only fail if `intervalCount` was 0.
 
 
 ### [`setSkipTime()`]()
@@ -289,13 +289,13 @@ This calculates the skip time from the iteration values. Each iteration is a set
 bool setSkipTime (time_ms_t value);
 ```
 
-This directly sets the `skiTime` and the `skipTimeSet` flag.
+This directly sets the `skipTime` and the `skipTimeSet` flag.
 
 **Parameters** :
 1. `value` : Time in milliseconds
 
 **Return** :
-1. `true` : Setting skip time was successful
+1. `true` : Setting skip time was successful.
 2. `false` : Setting skip time was unsuccessful. This can only fail if `intervalCount` was 0.
 
 ### [`setTaskMode()`]()
@@ -307,11 +307,11 @@ bool setTaskMode (uint8_t mode);
 Sets the task mode.
 
 **Parameters** :
-1. `mode` : One of the 8 supported modes
+1. `mode` : One of the 8 supported modes.
 
 **Return** :
-1. `true` : Setting skip mode was successful
-2. `false` : Setting skip mode was unsuccessful. This can only fail if the input value was invalid.
+1. `true` : Setting task mode was successful.
+2. `false` : Setting task mode was unsuccessful. This can only fail if the input value was invalid.
 
 ### [`setSleepMode()`]()
 
@@ -319,14 +319,14 @@ Sets the task mode.
 bool setSleepMode (uint8_t mode);
 ```
 
-Sets the sleep mode. A task enters to sleep mode after the specified number of iterations has completed. That means, this sleep mode only applies to iterated tasks. The values can be, `PT_SLEEP_DISABLE` for disabling the task (reset all states and counters) or `PT_SLEEP_SUSPEND` for suspending.
+Sets the sleep mode. A task enters into sleep mode after the specified number of iterations has completed. That means, sleep mode only applies to iterated tasks. The values can be, `PT_SLEEP_DISABLE` for disabling the task (reset all states and counters) or `PT_SLEEP_SUSPEND` for suspending the task.
 
 **Parameters** :
 1. `mode` : One of the 2 supported modes - `PT_SLEEP_DISABLE`, `PT_SLEEP_SUSPEND`
 
 **Return** :
-1. `true` : Setting skip mode was successful
-2. `false` : Setting skip mode was unsuccessful. This can only fail if the input value was invalid.
+1. `true` : Setting sleep mode was successful.
+2. `false` : Setting sleep mode was unsuccessful. This can only fail if the input value was invalid.
 
 ### [`isInputError()`]()
 
