@@ -81,8 +81,20 @@ If you open the serial monitor, you will see `Hello World` printed every second.
 
 ## Modes
 
+There are two types of tasks - **oneshot** and **spanning**. A oneshot task is executed **once** every recurring intervals. See the graph below.
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Oneshot_1.png" alt="ptScheduler Oneshot Task" width="700"/>
+
+For example, every time a oneshot task is executed, you can toggle the state of an LED. This will blink the LED at every interval.
+
+A **spanning task** is a one that is executed repeatedly during an interval. See the graph below.
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Equal-Initerval_1.png" alt="ptScheduler Spanning Task" width="700"/>
+
 Depending on how a task is executed, there are 8 modes. Each mode differ based on three things.
 
 ### 1. Equal or Unequal intervals
 
-Tasks are periodic and their intervals can be different.
+Tasks are periodic and their intervals can be equal or unequal. For example below is a spanning task 
+
+pTschdeuler allows to set any number of intervals of any length.
