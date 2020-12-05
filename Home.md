@@ -103,7 +103,7 @@ Tasks are **periodic** or **recurring** and their intervals can be equal or uneq
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Unequal-Interval_1.png" alt="ptScheduler Unequal Interval Spanning Task" width="700"/>
 
-pTschdeuler allows you to set any number of intervals of any length. For example, something like below is also possible with 6 interval values of different lengths. Every interval set is called an **iteration**. This iteration or pattern can repeat as many times you want.
+pTschdeuler allows you to set any number of intervals of any length. For example, something like below is also possible with 6 interval values of different lengths. Every **interval set** is called an **iteration**. This iteration or pattern can repeat as many times you want.
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Unequal-Interval_2.png" alt="ptScheduler Unequal Interval Spanning Task" width="700"/>
 
@@ -178,5 +178,7 @@ This spanning task has two unequal intervals T<sub>1</sub> and T<sub>2</sub> and
 Call `setTaskMode(PT_MODE_UIS)` to use this mode.
 
 In addition to these, you can set a skip time or a pre-task delay. You can either express this delay in milliseconds, number of intervals or number of iterations.
+
+<img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Skipped_1.png" alt="ptScheduler Skipped Task" width="700"/>
 
 See the next page for detailed explanation of all functions and variables.
