@@ -2,7 +2,7 @@
 
 ##  Description
 
-**Pretty tiny Scheduler** or **ptScheduler** is a non-preemptive task scheduler that helps you write **non-blocking periodic tasks** easily and effectively without using ordinary delay routines or using `millis()` function on your own.
+**Pretty tiny Scheduler** or **ptScheduler** is a non-preemptive task scheduler Arduino library for writing **non-blocking periodic tasks** easily and effectively without using ordinary delay routines or using `millis()` function on your own.
 
 Under the hood, ptScheduler uses the native `millis()` implementation. The `millis()` function is a timer based **ISR** that increments a global counter variable (unsigned integer) every millisecond.
 
