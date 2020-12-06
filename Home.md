@@ -179,7 +179,8 @@ This spanning task has two unequal intervals T<sub>1</sub> and T<sub>2</sub> and
 
 Call `setTaskMode(PT_MODE_UIS)` to use this mode.
 
-In addition to these, you can set a skip time or a pre-task delay. You can either express this delay in milliseconds, number of intervals or number of iterations. T<sub>s</sub> is the skip time.
+
+In addition to these, you can set a **skip time** or a **pre-task delay**. You can either express this delay in milliseconds, number of intervals or number of iterations. T<sub>s</sub> is the skip time.
 
 <img src="https://github.com/vishnumaiea/ptScheduler/blob/main/assets/ptScheduler-Task-Types-Skipped_1.png" alt="ptScheduler Skipped Task" width="700"/>
 
