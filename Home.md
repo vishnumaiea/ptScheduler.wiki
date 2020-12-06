@@ -29,6 +29,8 @@ To run a task, just enclose the **`call()`** function inside any **conditional s
 
 9. ptScheduler tasks can coexist with preemptive RTOS tasks (such as FreeRTOS tasks).
 
+10. ptScheduler is **millis() overflow** safe.
+
 ###  Limitations
 
 1. ptScheduler is not a replacement for a proper RTOS and doesn't have advanced features.
