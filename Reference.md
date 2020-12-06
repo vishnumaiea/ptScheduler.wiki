@@ -23,7 +23,7 @@ Here we have all the modes and constants defined.
 ## Typedefs
 
 ```cpp
-typedef int64_t time_ms_t;  //time in milliseconds
+typedef uint64_t time_ms_t;  //time in milliseconds
 ```
 
 There is only one custom type defined. `time_ms_t` is for storing millisecond values.
@@ -71,7 +71,7 @@ ptScheduler (time_ms_t interval_1);
 This is the simplest method to create a ptScheduler object.
 
 **Parameters** : 
-1. `interval_1` : Time in _milliseconds_. Negative values will be automatically converted to positive values using `abs()` method. The task mode will be set to `PT_MODE_EPO` and other values to their defaults. An array will be dynamically allocated to hold the interval value and the pointer `intervalList` is updated with the address of this location. `intervalLength` will be set to 1.
+1. `interval_1` : Time in _milliseconds_. The task mode will be set to `PT_MODE_EPO` and other values to their defaults. An array will be dynamically allocated to hold the interval value and the pointer `intervalList` is updated with the address of this location. `intervalLength` will be set to 1.
 
 **Return** : Nothing
 
