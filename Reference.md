@@ -1,3 +1,5 @@
+A complete tutorial and reference can be found at CIRCUITSTATE - https://circuitstate.com/tutorials/ptscheduler-a-minimal-cooperative-task-scheduler-for-arduino/
+
 ## Macro Constants
 
 Here we have all the modes and constants defined.
